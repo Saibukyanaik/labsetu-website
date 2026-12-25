@@ -1,4 +1,4 @@
-Hello from test 
+Hello from test nrt
 # LabSetu: lab test booking website (Narasaraopet)
 
 A website for a third-party lab-booking service. Patients log in with their phone number and an OTP, choose tests (sugar, blood, thyroid, packages…), pay online or at the lab, pick a visit time, and get their report within 2 hours. The partner lab sees who is coming today on its own desk page.
